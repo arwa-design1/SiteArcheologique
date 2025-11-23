@@ -1,0 +1,10 @@
+<h1>Liste des Sites Archéologiques</h1>
+<div class="mb-4">
+    <div  class="row">
+        @for(s of sites();track s.id){
+            <div class="col-md-4">
+                <app-patrimoine-item [data]="s"></app-patrimoine-item>
+            </div>
+        }
+    </div>
+</div>

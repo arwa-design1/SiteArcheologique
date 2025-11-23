@@ -1,0 +1,26 @@
+@if (site()) {
+
+  <h2 class="mb-3">{{ site()!.nom }}</h2>
+
+  <img [src]="site()!.photo" class="img-fluid rounded mb-3" />
+
+  <p><strong>Localisation :</strong> {{ site()!.localisation }}</p>
+  <p><strong>Prix d'entrée :</strong> {{ site()!.prixEntree }} DT</p>
+  <p><strong>Ouvert :</strong> {{ site()!.ouvert ? "Oui" : "Non" }}</p>
+  <p><strong>Date de découverte :</strong> {{ site()!.dateDecouverte | date }}</p>
+
+  <h4 class="mt-4">Description</h4>
+  <p>{{ site()!.description }}</p>
+
+  <h4 class="mt-4">Commentaires</h4>
+
+  <ul class="list-group">
+    @for (c of site()!.comments; track c.date) {
+      <li class="list-group-item">
+        <strong>{{ c.nom }}</strong> — {{ c.message }}
+        <span class="badge bg-primary float-end">{{ c.note }}/5</span>
+      </li>
+    }
+  </ul>
+
+}

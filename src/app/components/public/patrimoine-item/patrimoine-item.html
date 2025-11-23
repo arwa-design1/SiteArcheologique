@@ -1,0 +1,12 @@
+<div class="card shadow-sm mb-3">
+  <img [src]="data.photo" class="card-img-top" style="height: 200px; object-fit: cover;" />
+
+  <div class="card-body">
+    <h5>{{ data.nom }}</h5>
+    <p class="text-muted">{{ data.localisation }}</p>
+
+    <a [routerLink]="['/patrimoines', data.id]" class="btn btn-primary w-100">
+      Voir Détail
+    </a>
+  </div>
+</div>
