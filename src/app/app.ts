@@ -5,7 +5,7 @@ import { Public } from './components/public/public/public';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Public],
+  imports: [RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

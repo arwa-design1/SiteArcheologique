@@ -1,8 +1,12 @@
-<nav class="navbar navbar-expand navbar-dark bg-dark px-3">
-  <a routerLink="/patrimoines" class="navbar-brand">Patrimoines</a>
-  
+<nav class="navbar navbar-light bg-light">
+  <a class="navbar-brand" routerLink="/">MonSite</a>
+  <ul class="nav">
+    <li class="nav-item"><a class="nav-link" routerLink="/patrimoines">Patrimoines</a></li>
+    <li class="nav-item"><a class="nav-link" routerLink="/info">À propos</a></li>
+    <li class="nav-item">
+  <button class="btn btn-outline-primary" (click)="goToAdmin()">Admin</button>
+    </li>
+  </ul>
 </nav>
 
-<div class="container mt-3">
-  <router-outlet></router-outlet>
-</div>
+<router-outlet></router-outlet>

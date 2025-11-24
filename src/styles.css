@@ -3,3 +3,7 @@
     font-weight: bold;
     background-color: blueviolet;
 }
+.leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+}

@@ -7,9 +7,10 @@ localisation:string ;
 photo : string ;
 coordonnees: { lat: number; lng: number };
 ouvert: boolean;
-dateDecouverte : string ;
+dateDecouverte : Date ;
 prixEntree : number ;
 description: string;
 comments:Commentaire[] ;
+featured:boolean;
 
 }

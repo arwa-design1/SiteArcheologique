@@ -5,9 +5,12 @@
       "nom": "Site Archéologique de Carthage",
       "localisation": "Carthage, Tunis",
       "photo": "images/Carthage.webp",
-      "coordonnees": { "lat": 36.857, "lng": 10.323 },
+      "coordonnees": {
+        "lat": 36.857,
+        "lng": 10.323
+      },
       "ouvert": true,
-      "dateDecouverte": "1830-01-01",
+      "dateDecouverte": "1830-01-01T00:00:00.000Z",
       "prixEntree": 12,
       "description": "Carthage est l’un des sites les plus importants de Tunisie, fondé par les Phéniciens et devenu une grande puissance de la Méditerranée.",
       "comments": [
@@ -22,17 +25,27 @@
           "message": "Très beau site avec vue sur la mer.",
           "date": "2024-06-01",
           "note": 4
+        },
+        {
+          "nom": "Zohra",
+          "message": "ok",
+          "note": 2,
+          "date": "2025-11-24T04:02:50.074Z"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "2",
       "nom": "Amphithéâtre d'El Jem",
       "localisation": "El Jem, Mahdia",
       "photo": "images/El_Jem.webp",
-      "coordonnees": { "lat": 35.296, "lng": 10.706 },
+      "coordonnees": {
+        "lat": 35.296,
+        "lng": 10.706
+      },
       "ouvert": true,
-      "dateDecouverte": "1695-01-01",
+      "dateDecouverte": "1695-01-01T00:00:00.000Z",
       "prixEntree": 10,
       "description": "L'amphithéâtre d'El Jem est l’un des plus grands amphithéâtres romains du monde, très bien conservé.",
       "comments": [
@@ -41,6 +54,21 @@
           "message": "Très impressionnant, l’architecture est magnifique.",
           "date": "2024-03-27",
           "note": 5
+        },
+        {
+          "nom": "Sameh",
+          "message": "Bien",
+          "note": 5,
+          "date": "2025-11-24T04:14:25.610Z"
+        },
+        {
+          "nom": "Yomna",
+          "message": "its okay",
+          "note": 2,
+          "date": "2025-11-24T15:47:08.414Z",
+          "commentsArray": [
+            "dirt"
+          ]
         }
       ]
     },
@@ -49,9 +77,12 @@
       "nom": "Dougga",
       "localisation": "Tébessa, Béja",
       "photo": "images/Dougga.webp",
-      "coordonnees": { "lat": 36.421, "lng": 9.220 },
+      "coordonnees": {
+        "lat": 36.421,
+        "lng": 9.22
+      },
       "ouvert": true,
-      "dateDecouverte": "1840-01-01",
+      "dateDecouverte": "1840-01-01T00:00:00.000Z",
       "prixEntree": 8,
       "description": "Dougga, classée au patrimoine mondial de l’UNESCO, est l’une des villes romaines les mieux conservées d’Afrique du Nord.",
       "comments": [
@@ -60,6 +91,12 @@
           "message": "Superbe site, parfait pour les passionnés d’histoire.",
           "date": "2024-04-15",
           "note": 4
+        },
+        {
+          "nom": "Youssef",
+          "message": "Intéressant",
+          "note": 4,
+          "date": "2025-11-24T04:18:15.572Z"
         }
       ]
     },
@@ -68,21 +105,34 @@
       "nom": "Site de Kerkouane",
       "localisation": "Cap Bon, Nabeul",
       "photo": "images/Kerkouane.webp",
-      "coordonnees": { "lat": 36.947, "lng": 11.096 },
+      "coordonnees": {
+        "lat": 36.947,
+        "lng": 11.096
+      },
       "ouvert": false,
-      "dateDecouverte": "1952-01-01",
-      "prixEntree": 6,
+      "dateDecouverte": "1952-01-01T00:00:00.000Z",
+      "prixEntree": 22,
       "description": "Kerkouane est une ancienne ville punique exceptionnellement bien conservée, abandonnée au IIIe siècle av. J.-C.",
-      "comments": []
+      "comments": [
+        {
+          "nom": "Luna",
+          "message": "Beautiful Sites",
+          "date": "2025-11-24T13:04:40.049Z",
+          "note": 5
+        }
+      ]
     },
     {
       "id": "5",
       "nom": "Site Archéologique de Bulla Regia",
       "localisation": "Jendouba",
       "photo": "images/Bulla_Regia.webp",
-      "coordonnees": { "lat": 36.540, "lng": 8.701 },
+      "coordonnees": {
+        "lat": 36.54,
+        "lng": 8.701
+      },
       "ouvert": true,
-      "dateDecouverte": "1890-01-01",
+      "dateDecouverte": "1890-01-01T00:00:00.000Z",
       "prixEntree": 7,
       "description": "Bulla Regia est célèbre pour ses maisons romaines à étages souterrains, uniques au monde.",
       "comments": [
@@ -91,12 +141,46 @@
           "message": "Très intéressant, les maisons souterraines sont incroyables.",
           "date": "2024-02-10",
           "note": 5
+        },
+        {
+          "nom": "Zeineb",
+          "message": "Lovely sites",
+          "note": 4,
+          "date": "2025-11-24T05:27:28.971Z",
+          "commentsArray": [
+            "Historical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "537a",
+      "nom": "Carthage Byrsa",
+      "localisation": "Carthage, Tunis",
+      "photo": "https://th.bing.com/th/id/OSK.HEROgBHDq9Ii6YlYcO5nh2RwSqWTBOtwrF8fSNU21L0s0es?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "coordonnees": {
+        "lat": 36.852,
+        "lng": 10.323
+      },
+      "ouvert": false,
+      "dateDecouverte": "1830-01-01",
+      "prixEntree": 15,
+      "description": "La colline de Byrsa est le centre historique de Carthage, offrant des vestiges puniques et romains ainsi qu’une vue panoramique sur la Méditerranée.",
+      "comments": [
+        {
+          "nom": "Amina",
+          "message": "Vue incroyable et très instructif.",
+          "date": "2025-11-13",
+          "note": 5
         }
       ]
     }
   ],
-   "admin": {
-    "login": "admin",
-    "password": "admin123"
-  }
+  "admin": [
+    {
+      "id": "1",
+      "login": "admin",
+      "password": "mdp"
+    }
+  ]
 }

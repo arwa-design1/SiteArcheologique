@@ -1,7 +1,8 @@
 export interface Commentaire {
  nom:string,
  message:string, 
- date: string;
+ date: Date;
  note: number;
+  commentsArray?: string[];
 
 }

@@ -1,0 +1,38 @@
+<h3>Liste des patrimoines </h3>
+
+<div class="mb-3">
+  <button class="btn btn-success me-2" (click)="newSite()">Ajouter un patrimoine</button>
+  <input class="form-control d-inline-block w-50" placeholder="Recherche (nom, localisation...)" [(ngModel)]="searchTerm" />
+  <button class="btn btn-secondary ms-2" (click)="search()">Rechercher</button>
+  <button class="btn btn-outline-secondary ms-2" (click)="load()">Réinitialiser</button>
+</div>
+
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>Nom</th>
+      <th>Localisation</th>
+      <th>Ouvert</th>
+      <th>Prix</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <p>Total sites: {{ sites().length }}</p>
+
+    @for(s of sites(); track s.id) {
+      <tr>
+        <td>{{ s.nom }}</td>
+        <td>{{ s.localisation }}</td>
+        <td>{{ s.ouvert ? 'Oui' : 'Non' }}</td>
+        <td>{{ s.prixEntree }} TND</td>
+        <td>
+          <button class="btn btn-primary btn-sm me-1" (click)="edit(s)">Modifier</button>
+          <button class="btn btn-danger btn-sm" (click)="delete(s)">Supprimer</button>
+          <button class="btn btn-warning btn-sm" (click)="toggleFeatured(s)">  {{ s.featured ? '★' : '☆' }}</button>
+        </td>
+      </tr>
+    }
+    
+  </tbody>
+</table>
