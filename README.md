@@ -1,59 +1,83 @@
-# Projet
+# Site Archéologique
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
+## Overview
 
-## Development server
+Site Archéologique is a web application developed to facilitate the management and exploration of archaeological sites.
 
-To start a local development server, run:
+The application provides separate interfaces for administrators and visitors, allowing archaeological information, excavation activities, and artefacts to be organized and explored.
+
+## Main Features
+
+- Visitor interface for exploring archaeological sites.
+- Administrative interface for managing archaeological information.
+- Management of archaeological sites.
+- Management of excavation activities.
+- Management of archaeological artefacts.
+- Authentication and protected administrative routes.
+- Interactive map functionality.
+
+## Technologies Used
+
+- **Frontend:** Angular 20
+- **Language:** TypeScript
+- **Styling:** HTML5, CSS3
+- **Maps:** Leaflet
+- **Data management:** JSON Server
+- **Tools:** Git, GitHub, Visual Studio Code
+
+## Project Structure
+
+- `src/app/components/` – Application components and user interfaces.
+- `src/app/models/` – Data models.
+- `src/app/services/` – Application services.
+- `src/app/guards/` – Route protection.
+- `src/app/pipes/` – Custom pipes.
+- `src/json-server/` – Local JSON Server database.
+- `src/assets/` – Images and other static resources.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Angular CLI
+- JSON Server
+
+### Installation
+
+Clone the repository:
 
 ```bash
-ng serve
+git clone YOUR_REPOSITORY_URL
+cd SiteArcheologique
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Install the dependencies:
 
 ```bash
-ng generate component component-name
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Start the JSON Server
+
+The application uses JSON Server for local data management.
 
 ```bash
-ng generate --help
+npx json-server@0.17.4 --watch src/json-server/db.json --port 3000
 ```
 
-## Building
+### Start the Angular Application
 
-To build the project run:
+In a separate terminal:
 
 ```bash
-ng build
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Open your browser at:
 
-## Running unit tests
+`http://localhost:4200/`
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Project Goal
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+The project aims to provide an organized and accessible digital platform for managing archaeological information and exploring archaeological heritage.
